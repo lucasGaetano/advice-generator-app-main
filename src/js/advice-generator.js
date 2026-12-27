@@ -11,7 +11,7 @@ async function genarateRandomAdvice() {
         }
 
         const randomAdvice = await url.json();
-        idAdvice.innerText = `ADIVICE #${randomAdvice.slip.id}`;
+        idAdvice.innerText = `ADVICE #${randomAdvice.slip.id}`;
         adviceDescription.innerText = `"${randomAdvice.slip.advice}"`;
 
     } catch (error) {
